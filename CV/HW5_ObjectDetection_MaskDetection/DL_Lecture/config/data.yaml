@@ -1,0 +1,5 @@
+train: C:/Users/Catholic/PycharmProjects/PythonProject/DL_Lecture/data/mask_archive/images
+val: C:/Users/Catholic/PycharmProjects/PythonProject/DL_Lecture/data/mask_archive/val_images
+
+nc: 3
+names: ['without_mask', 'with_mask', 'mask_weared_incorrect']
